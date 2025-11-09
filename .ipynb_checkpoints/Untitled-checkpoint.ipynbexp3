@@ -49,7 +49,11 @@
   },
   {
    "cell_type": "code",
+<<<<<<< HEAD
    "execution_count": 1,
+=======
+   "execution_count": 13,
+>>>>>>> 8694af173309c7e6e8698dbe317a9b14e271f758
    "id": "590695d3-1a91-4834-bc1a-0424c9aa18d8",
    "metadata": {},
    "outputs": [
